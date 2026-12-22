@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>DonTur</title>
+    <link rel="stylesheet" href="../CSS/base.css">
+
+    
+</head>
+<body>
+    <header class="header">
+        <div class="header_menu">
+          <div class="header_menu_logo">
+            <img src="/" alt="логотип">
+          </div>
+          
+          <nav class="header_menu_navigate">
+            <ul>
+                <li>
+                    <a href="index.html">Главная</a>
+                </li>
+                <li>
+                    <a href="Login.html">Вход</a>
+                </li>
+                <li>
+                    <a href="Profil.html">Профиль</a>
+                </li>
+                <li>
+                    <a href="Landmark.html">Достопримечательность</a>
+                </li>
+            </ul>
+          </nav>
+
+          <div class="header_menu_buttonDT">
+
+            <button>Темная тема</button>
+
+          </div>
+
+        </div>
+
+    </header>
+
+<section id="landmark_form">
+    <div class="landmark_conteiner">
+        <div class="landmark_form_title">
+            <h2>Форма добавления достопримечательностей</h2>
+        </div>
+
+        <div class="Landmark_form">
+                <form action="" name="AdminAdd_form">
+                    <div class="Landmark_input">
+                        <label for="nazvanie">Название достопримечательности</label>
+                        <input type="text" name="nazvanie" placeholder="Название" required>
+                    </div>
+
+                    <div class="Landmark_input">
+                        <label for="avtor">Автор</label>
+                        <input type="text" name="avtor" placeholder="Фамилия или организация" required>
+                    </div>
+
+
+                    <div class="login_input">
+                        <label for="Caterogy_Landmark">Категория</label>
+                        <select name="Caterogy_Landmark" id="Caterogy_Landmark">
+                            <option value="">выберите категорию</option>
+                            <option value="Museums">Музеи</option>
+                            <option value="Architectural monuments">Памятники архитектуры</option>
+                            <option value="Natural feature">Природный объект</option>
+                            <option value="Historic site">Историческое место</option>
+                            <option value="Religious structure">Релииозное сооружение</option>
+                            <option value="Other">Другое</option>
+                        </select>
+                    </div>
+
+                    <div class="Landmark_textarea">
+                        <label for="Landmark_description">Описание</label>
+                        <textarea name="Landmark_description" id="Landmark_description" required></textarea>
+                    </div>
+                    
+                    <div class="login_input">
+                        <label for="image">Добавьте изображение</label>
+                        <input type="file" name="image" required>
+                    </div>
+
+                    <div class="login_input">
+                        <label>Дополнительные изображения</label>
+                        <input type="file" name="image"  required>
+                    </div>
+
+                    
+
+
+
+                    
+
+
+
+                    <div class="Landmark_form_button">
+                        <button>Добавить достопримечательность</button>
+
+                    </div>
+
+                    
+                    
+                </form>
+
+            </div>
+    </div>
+</section>
+
+    <section id="my-landmarks">
+    <div class="landmark-cards">
+        <h2 class="my-landmarks__title">
+            Мои достопримечательности
+        </h2>
+
+        <div class="my-landmarks__list">
+            <div class="landmark-card">
+                <h3 class="landmark-card__title">
+                    Домбасс арена
+                </h3>
+
+                <p class="landmark-card__status">
+                    На проверке
+                </p>
+
+                <time class="landmark-card__date">
+                    15.12.2026
+                </time>
+
+                <a href="#" class="landmark-card__edit">
+                    Редактировать
+                </a>
+            </div>
+        
+            <div class="landmark-card">
+                <h3 class="landmark-card__title">
+                    Набережная Кальмиуса
+                </h3>
+
+                <p class="landmark-card__status">
+                    На проверке
+                </p>
+
+                <time class="landmark-card__date">
+                    15.12.2026
+                </time>
+
+                <a href="#" class="landmark-card__edit">
+                    Редактировать
+                </a>
+            </div>
+        
+            <div class="landmark-card">
+                <h3 class="landmark-card__title">
+                    Парк Щербакова
+                </h3>
+
+                <p class="landmark-card__status">
+                    На проверке
+                </p>
+
+                <time class="landmark-card__date">
+                    15.12.2026
+                </time>
+
+                <a href="#" class="landmark-card__edit">
+                    Редактировать
+                </a>
+            </div>
+
+            
+        </div>
+    </div>
+</section>
+
+
+
+
+
+    
+
+
+    <footer class="footer" id="footer">
+        <div class="footer_elements">
+            <div class="footer_elements_phone">+7-949-111-11-11</div>
+
+            <div class="footer_elements_email">DonTurist12@gmail.com</div>
+
+
+
+        </div>
+
+        <nav class="footer_navigaye">
+            <ul>
+                <li>
+                    <a href="#">Ссылка</a>
+                </li>
+
+                <li>
+                    <a href="#">Ссылка</a>
+                </li>
+                <li>
+                    <a href="#">Ссылка</a>
+                </li>
+                <li>
+                    <a href="#">Ссылка</a>
+                </li>
+                <li>
+                    <a href="#">Ссылка</a>
+                </li>
+                <li>
+                    <a href="#">Ссылка</a>
+                </li>
+                <li>
+                    <a href="#">Ссылка</a>
+                </li>
+            </ul>
+        </nav>
+    </footer>
+    
+</body>
+</html>
