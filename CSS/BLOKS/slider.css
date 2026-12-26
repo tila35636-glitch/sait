@@ -1,0 +1,148 @@
+.slider {
+            position: relative;
+            max-width: 700px;
+            height: 350px;
+            margin: 0 auto;
+            overflow: hidden;
+            border-radius: 16px;
+            background: #222;
+        }
+
+        /* Радиокнопки управляют слайдами, но визуально не показываются */
+        .slider input {
+            position: absolute;
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .slides {
+            display: flex;
+            width: 400%;
+            height: 100%;
+            transition: transform 0.5s ease;
+        }
+
+        .slide {
+            display: flex;
+            flex: 0 0 25%;
+            align-items: center;
+            justify-content: center;
+            padding: 30px;
+            color: white;
+            text-align: center;
+        }
+
+        .slide:nth-child(1) {
+            background: linear-gradient(135deg, #1769aa, #57b8ff);
+        }
+
+        .slide:nth-child(2) {
+            background: linear-gradient(135deg, #7241a8, #d15fa5);
+        }
+
+        .slide:nth-child(3) {
+            background: linear-gradient(135deg, #168a68, #76bd57);
+        }
+
+        .slide:nth-child(4) {
+            background: linear-gradient(135deg, #7241a8, #76bd57);
+        }
+
+        .slide h2 {
+            margin-top: 0;
+            font-size: 32px;
+        }
+
+        /* Перемещение ленты к выбранному слайду */
+        #slide-1:checked ~ .slides {
+            transform: translateX(0);
+        }
+
+        #slide-2:checked ~ .slides {
+            transform: translateX(-25%);
+        }
+
+        #slide-3:checked ~ .slides {
+            transform: translateX(-50%);
+        }
+
+        #slide-4:checked ~ .slides {
+            transform: translateX(-75%);
+        }
+
+
+
+        /* Стрелки */
+        .arrow {
+            position: absolute;
+            z-index: 2;
+            top: 50%;
+            display: none;
+            width: 42px;
+            height: 42px;
+            align-items: center;
+            justify-content: center;
+            transform: translateY(-50%);
+            border-radius: 50%;
+            background: rgb(0 0 0 / 45%);
+            color: white;
+            font-size: 26px;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .arrow:hover {
+            background: rgb(0 0 0 / 70%);
+        }
+
+        .arrow-left {
+            left: 15px;
+        }
+
+        .arrow-right {
+            right: 15px;
+        }
+
+        #slide-1:checked ~ .controls .for-1,
+        #slide-2:checked ~ .controls .for-2,
+        #slide-3:checked ~ .controls .for-3, 
+        #slide-4:checked ~ .controls .for-4 {
+            display: flex;
+        }
+
+        /* Точки-переключатели */
+        .dots {
+            position: absolute;
+            z-index: 3;
+            right: 0;
+            bottom: 18px;
+            left: 0;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .dots label {
+            width: 12px;
+            height: 12px;
+            border: 2px solid white;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+
+        #slide-1:checked ~ .dots label[for="slide-1"],
+        #slide-2:checked ~ .dots label[for="slide-2"],
+        #slide-3:checked ~ .dots label[for="slide-3"], 
+        #slide-4:checked ~ .dots label[for="slide-4"] {
+            background: white;
+        }
+
+        @media (max-width: 500px) {
+            .slider {
+                height: 280px;
+            }
+
+            .slide h2 {
+                font-size: 24px;
+            }
+        }

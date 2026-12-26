@@ -4,7 +4,7 @@
     align-items: center;
     min-height: 100vh;
     
-    background: url(/IMAGES/Donbass_Arena.png) no-repeat;
+    background: url(../IMAGES/Donbass_Arena.png) no-repeat;
     background-size: cover;
     background-position: center;
 }

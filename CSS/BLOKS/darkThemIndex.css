@@ -1,0 +1,107 @@
+
+.home-page #theme-toggle {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+}
+
+.home-page .header_menu_buttonDT label {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    padding: 0 12px;
+    color: var(--dark);
+    background-color: var(--lazr);
+    border-radius: 12px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.home-page #theme-toggle:focus-visible + label {
+    outline: 3px solid var(--dark);
+    outline-offset: 3px;
+}
+
+.home-page .dark_theme {
+    display: none;
+}
+
+.home-page:has(#theme-toggle:checked) .light_theme {
+    display: none;
+}
+
+.home-page:has(#theme-toggle:checked) .dark_theme {
+    display: inline;
+}
+
+
+.home-page:has(#theme-toggle:checked) {
+    --page-bg: #19191B;
+    --text-color: #f4f4f5;
+    --card-bg: #29292f;
+    --surface-bg: #24242a;
+    --muted-text: #c3c3ca;
+    --surface-border: #45454d;
+}
+
+.home-page:has(#theme-toggle:checked) .header_link {
+    color: var(--muted-text);
+}
+
+.home-page:has(#theme-toggle:checked) .header_link.active,
+.home-page:has(#theme-toggle:checked) .header_link:hover {
+    color: #ffffff;
+}
+
+.home-page:has(#theme-toggle:checked) .landmark-card_content a{
+    color: #ffffff;
+}
+
+
+
+.home-page:has(#theme-toggle:checked) .burger span{
+    background-color: #ffffff
+}
+
+.home-page:has(#theme-toggle:checked) .serch_container .serch_input input {
+    color: #ffffff;
+    background-color: var(--surface-bg);
+    border-color: var(--lazr);
+}
+
+.home-page:has(#theme-toggle:checked) .serch_container .serch_input input::placeholder {
+    color: var(--muted-text);
+}
+
+.home-page:has(#theme-toggle:checked) .advengas_content {
+    color: var(--text-color);
+    background-color: var(--surface-bg);
+    border: 1px solid var(--surface-border);
+}
+
+.home-page:has(#theme-toggle:checked) .landmark-card {
+    color: var(--text-color);
+    background-color: var(--surface-bg);
+    border: 1px solid var(--surface-border);
+}
+
+.home-page:has(#theme-toggle:checked) .landmark-card_content p,
+.home-page:has(#theme-toggle:checked) .landmark-card_content time {
+    color: var(--muted-text);
+}
+
+.home-page:has(#theme-toggle:checked) .footer {
+    color: #ffffff;
+    background-color: #111113;
+}
+
+.home-page:has(#theme-toggle:checked) .footer_bottom {
+    border-color: var(--surface-border);
+}

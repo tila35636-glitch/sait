@@ -1,0 +1,49 @@
+.hero_contein{
+    width: 100%;
+    display: flex;
+    padding: 40px 5%;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    flex-direction: column;
+    
+    
+}
+
+.hero_contein h1{
+    font-weight: 800;
+    font-size: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero_content p{
+    font-weight: 600;
+    font-size: 24px;
+    letter-spacing: -0.57px;
+}
+
+
+
+.hero_content{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+
+.hero_img{
+    width: 50%;
+    flex-shrink: 0;
+}
+
+
+
+.hero_img img{
+    object-fit: contain;
+    display: block;
+    width: 100%;
+    height: auto;
+}

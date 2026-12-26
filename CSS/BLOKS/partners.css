@@ -1,0 +1,33 @@
+.Partners_conteiner{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 5%;
+    gap: 50px;
+}
+
+.Partners_content{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 100px;
+}
+
+.Partners_conteiner h2{
+    font-weight: 800;
+    font-size: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Partners_content img{
+    object-fit: contain;
+    max-width: 220px;
+    width: auto;
+    height: 70px;
+}

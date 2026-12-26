@@ -1,226 +1,130 @@
 <!DOCTYPE html>
 <html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <title>DonTur</title>
-    <link rel="stylesheet" href="../CSS/base.css">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>DonTur</title>
+        <link rel="stylesheet" href="../CSS/base.css">
+    </head>
+    <body>
+        <header class="header">
+            <div class="header_conteiner">
+                <nav class="header_menu_navigate">
+                    <div class="header_menu_logo">
+                        <img alt="логотип" src="../IMAGES/Логотип_компании_«Ростелеком».png">
+                    </div>
+                    <input type="checkbox" id="menu-toggle" class="menu_toggle">
+
+                    <label for="menu-toggle" class="burger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </label>    
 
     
-</head>
-<body>
-    <header class="header">
-        <div class="header_menu">
-          <div class="header_menu_logo">
-            <img src="/" alt="логотип">
-          </div>
-          
-          <nav class="header_menu_navigate">
-            <ul>
-                <li>
-                    <a href="index.html">Главная</a>
-                </li>
-                <li>
-                    <a href="Login.html">Вход</a>
-                </li>
-                <li>
-                    <a href="Profil.html">Профиль</a>
-                </li>
-                <li>
-                    <a href="Landmark.html">Достопримечательность</a>
-                </li>
-            </ul>
-          </nav>
+                    
 
-          <div class="header_menu_buttonDT">
-
-            <button>Темная тема</button>
-
-          </div>
-
-        </div>
-
-    </header>
-
-<section id="landmark_form">
-    <div class="landmark_conteiner">
-        <div class="landmark_form_title">
-            <h2>Форма добавления достопримечательностей</h2>
-        </div>
-
-        <div class="Landmark_form">
+                   
+                    <ul class="header_list">
+                        <li class="header_menu-item"> <a class="header_link active" href="index.html"> Главная </a> </li>
+                        <li class="header_menu-item"> <a class="header_link" href="Landmark.html"> Достопримечательность </a> </li>
+                        <li class="header_menu-item"> <a class="header_link" href="Profil.html"> Профиль </a> </li>
+                        <li class="header_menu-item"> <a class="header_link" href="Login.html"> Вход </a> </li>
+                    </ul>
+                    <div class="header_menu_buttonDT">
+                        <input id="theme-toggle" type="checkbox">
+                        <label for="theme-toggle"> <span class="light_theme"> Темная тема </span> <span class="dark_theme"> Светлая тема </span> </label>
+                    </div>
+                </nav>
+            </div>
+        </header>
+        <section id="landmark_form">
+            <div class="Login_form_landmark">
                 <form action="" name="AdminAdd_form">
-                    <div class="Landmark_input">
+                    <h2>Форма добавления достопримечательностей</h2>
+                    <div class="login_input">
                         <label for="nazvanie">Название достопримечательности</label>
-                        <input type="text" name="nazvanie" placeholder="Название" required>
+                        <input type="text" name="nazvanie" placeholder="Название" required="">
                     </div>
-
-                    <div class="Landmark_input">
+                    <div class="login_input">
                         <label for="avtor">Автор</label>
-                        <input type="text" name="avtor" placeholder="Фамилия или организация" required>
+                        <input type="text" name="avtor" placeholder="Фамилия или организация" required="">
                     </div>
-
-
                     <div class="login_input">
                         <label for="Caterogy_Landmark">Категория</label>
-                        <select name="Caterogy_Landmark" id="Caterogy_Landmark">
-                            <option value="">выберите категорию</option>
-                            <option value="Museums">Музеи</option>
-                            <option value="Architectural monuments">Памятники архитектуры</option>
-                            <option value="Natural feature">Природный объект</option>
-                            <option value="Historic site">Историческое место</option>
-                            <option value="Religious structure">Релииозное сооружение</option>
-                            <option value="Other">Другое</option>
-                        </select>
+                        <select name="Caterogy_Landmark" id="Caterogy_Landmark"> <option value="">выберите категорию</option> <option value="Museums">Музеи</option> <option value="Architectural monuments">Памятники архитектуры</option> <option value="Natural feature">Природный объект</option> <option value="Historic site">Историческое место</option> <option value="Religious structure">Релииозное сооружение</option> <option value="Other">Другое</option> </select>
                     </div>
-
-                    <div class="Landmark_textarea">
+                    <div class="login_input">
                         <label for="Landmark_description">Описание</label>
-                        <textarea name="Landmark_description" id="Landmark_description" required></textarea>
+                        <textarea name="Landmark_description" id="Landmark_description" required=""></textarea>
                     </div>
-                    
                     <div class="login_input">
                         <label for="image">Добавьте изображение</label>
-                        <input type="file" name="image" required>
+                        <input type="file" name="image" required="">
                     </div>
-
                     <div class="login_input">
                         <label>Дополнительные изображения</label>
-                        <input type="file" name="image"  required>
+                        <input type="file" name="image" required="">
                     </div>
-
-                    
-
-
-
-                    
-
-
-
-                    <div class="Landmark_form_button">
+                    <div class="Login_form_button">
                         <button>Добавить достопримечательность</button>
-
                     </div>
-
-                    
-                    
                 </form>
-
             </div>
-    </div>
-</section>
-
-    <section id="my-landmarks">
-    <div class="landmark-cards">
-        <h2 class="my-landmarks__title">
-            Мои достопримечательности
-        </h2>
-
-        <div class="my-landmarks__list">
-            <div class="landmark-card">
-                <h3 class="landmark-card__title">
-                    Домбасс арена
-                </h3>
-
-                <p class="landmark-card__status">
-                    На проверке
-                </p>
-
-                <time class="landmark-card__date">
-                    15.12.2026
-                </time>
-
-                <a href="#" class="landmark-card__edit">
-                    Редактировать
-                </a>
+        </section>
+        <section id="my-landmarks">
+            <div class="landmark-cards_List">
+                <h2> Мои достопримечательности</h2>
+                <div class="landmark-card">
+                    <img src="../IMAGES/Donbass_Arena.png" alt="Донбасс арена">
+                    <div class="landmark-card_content">
+                        <h3> Домбасс арена </h3>
+                        <p> Статус: на проверке </p>
+                        <time> 15.12.2026 </time>
+                        <a href="Landmark.html"> Редактировать </a>
+                    </div>
+                </div>
+                <div class="landmark-card">
+                    <img src="../IMAGES/5ddf3710138c5375df4d86f045d45441.jpg" alt="Набережная Кальмиуса">
+                    <div class="landmark-card_content">
+                        <h3>Набережная Кальмиуса</h3>
+                        <p>Статус: на проверке</p>
+                        <time> 15.12.2026 </time>
+                        <a href="Landmark.html"> Редактировать </a>
+                    </div>
+                </div>
+                <div class="landmark-card">
+                    <img src="../IMAGES/sherb.jpg" alt="Парк Щербакова">
+                    <div class="landmark-card_content">
+                        <h3>Парк Щербакова</h3>
+                        <p>Статус: на проверке</p>
+                        <time> 15.12.2026 </time>
+                        <a href="Landmark.html"> Редактировать </a>
+                    </div>
+                </div>
             </div>
-        
-            <div class="landmark-card">
-                <h3 class="landmark-card__title">
-                    Набережная Кальмиуса
-                </h3>
-
-                <p class="landmark-card__status">
-                    На проверке
-                </p>
-
-                <time class="landmark-card__date">
-                    15.12.2026
-                </time>
-
-                <a href="#" class="landmark-card__edit">
-                    Редактировать
-                </a>
+        </section>
+        <footer class="footer" id="footer">
+            <div class="footer_elements">
+                <div class="footer_logo">
+                    <img src="../IMAGES/Логотип_компании_«Ростелеком».png" alt="логотип">
+                </div>
+                <div class="footer_contacks">
+                    <p>Контакты</p>
+                    <p>+7-949-111-11-11</p>
+                    <p>DonTurist12@gmail.com</p>
+                </div>
+                <nav class="footer_navigaye">
+                    <ul>
+                        <li> <a href="#">Главная</a> </li>
+                        <li> <a href="#">Достопримечательности</a> </li>
+                        <li> <a href="#">Профиль</a> </li>
+                    </ul>
+                </nav>
             </div>
-        
-            <div class="landmark-card">
-                <h3 class="landmark-card__title">
-                    Парк Щербакова
-                </h3>
-
-                <p class="landmark-card__status">
-                    На проверке
-                </p>
-
-                <time class="landmark-card__date">
-                    15.12.2026
-                </time>
-
-                <a href="#" class="landmark-card__edit">
-                    Редактировать
-                </a>
+            <div class="footer_bottom">
+                <p>© 2026 DonTur. Все права защищены.</p>
             </div>
-
-            
-        </div>
-    </div>
-</section>
-
-
-
-
-
-    
-
-
-    <footer class="footer" id="footer">
-        <div class="footer_elements">
-            <div class="footer_elements_phone">+7-949-111-11-11</div>
-
-            <div class="footer_elements_email">DonTurist12@gmail.com</div>
-
-
-
-        </div>
-
-        <nav class="footer_navigaye">
-            <ul>
-                <li>
-                    <a href="#">Ссылка</a>
-                </li>
-
-                <li>
-                    <a href="#">Ссылка</a>
-                </li>
-                <li>
-                    <a href="#">Ссылка</a>
-                </li>
-                <li>
-                    <a href="#">Ссылка</a>
-                </li>
-                <li>
-                    <a href="#">Ссылка</a>
-                </li>
-                <li>
-                    <a href="#">Ссылка</a>
-                </li>
-                <li>
-                    <a href="#">Ссылка</a>
-                </li>
-            </ul>
-        </nav>
-    </footer>
-    
-</body>
+        </footer>
+    </body>
 </html>
