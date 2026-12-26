@@ -105,7 +105,7 @@
 
         #slide-1:checked ~ .controls .for-1,
         #slide-2:checked ~ .controls .for-2,
-        #slide-3:checked ~ .controls .for-3, 
+        #slide-3:checked ~ .controls .for-3,
         #slide-4:checked ~ .controls .for-4 {
             display: flex;
         }
@@ -132,7 +132,7 @@
 
         #slide-1:checked ~ .dots label[for="slide-1"],
         #slide-2:checked ~ .dots label[for="slide-2"],
-        #slide-3:checked ~ .dots label[for="slide-3"], 
+        #slide-3:checked ~ .dots label[for="slide-3"],
         #slide-4:checked ~ .dots label[for="slide-4"] {
             background: white;
         }

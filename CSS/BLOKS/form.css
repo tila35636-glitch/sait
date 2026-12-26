@@ -3,8 +3,8 @@
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    
-    
+
+
 }
 
 #report_form{
@@ -37,7 +37,7 @@
     padding: 30px 40px;
     border: 2px solid rgb(255, 255, 255, .2);
     background-color: var(--lazr);
-    
+
 }
 
 .Login_form_landmark .login_input{

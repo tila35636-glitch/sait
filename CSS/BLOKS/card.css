@@ -1,33 +1,28 @@
-#my-landmarks{
+#my-landmarks {
     width: 100%;
     padding: 40px 5%;
 }
 
-.landmark-cards_List{
+.landmark-cards_List {
     display: flex;
     flex-direction: column;
     gap: 50px;
     width: 100%;
 }
 
-.landmark-cards_List h1{
+.landmark-cards_List h1,
+.landmark-cards_List h2 {
     display: flex;
     align-items: center;
     justify-content: center;
     font-weight: 800;
     font-size: 36px;
+    text-align: center;
 }
 
-.landmark-cards_List h2{
+.landmark-card {
     display: flex;
-    align-items: center;
-    justify-content: center;
-    font-weight: 800;
-    font-size: 36px;
-}
-
-.landmark-card{
-    display: flex;
+    align-items: stretch;
     width: 100%;
     min-height: 250px;
     background: #fff;
@@ -35,30 +30,35 @@
     overflow: hidden;
 }
 
-.landmark-card img{
-    width: 35%;
+
+.landmark-card > img {
+    display: block;
+    flex: 0 0 40%;
+    width: 40%;
+    max-width: 40%;
     min-height: 250px;
     object-fit: cover;
 }
 
-.landmark-card_content{
+.landmark-card_content {
     display: flex;
+    flex: 1;
     flex-direction: column;
     justify-content: center;
     gap: 15px;
+    min-width: 0;
     padding: 25px;
-    flex: 1;
 }
 
-.landmark-card_content h3{
+.landmark-card_content h3 {
     font-weight: 600;
     font-size: 24px;
 }
 
-.landmark-card_content a{
+.landmark-card_content a {
     color: var(--dark);
 }
 
-.landmark-card_content a:hover{
+.landmark-card_content a:hover {
     text-decoration: underline;
 }

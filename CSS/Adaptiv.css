@@ -1,25 +1,26 @@
-.menu_toggle, .burger {
+.menu_toggle,
+.burger {
     display: none;
 }
 
 
-@media (max-width: 1200px){
-    .header_conteiner{
+@media (max-width: 1200px) {
+    .header_conteiner {
         width: calc(100% - 40px);
     }
 
-    .header_list{
+    .header_list {
         gap: 25px;
     }
 
-    .header_menu_logo{
+    .header_menu_logo {
         width: 170px;
     }
 }
 
 
-@media (max-width: 900px){
-    .header_menu_navigate{
+@media (max-width: 900px) {
+    .header_menu_navigate {
         position: relative;
         display: flex;
         flex-wrap: wrap;
@@ -27,21 +28,23 @@
         gap: 12px;
     }
 
-    .header_menu_logo{
+    .header_menu_logo {
         width: 150px;
         margin-right: auto;
     }
 
-    .menu_toggle{
-        display: block;
+    .menu_toggle {
         position: absolute;
+        display: block;
         width: 1px;
         height: 1px;
+        overflow: hidden;
         opacity: 0;
-        
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
     }
 
-    .burger{
+    .burger {
         display: flex;
         flex-direction: column;
         justify-content: center;
@@ -52,37 +55,42 @@
         cursor: pointer;
     }
 
-    .burger span{
+    .burger span {
         width: 20px;
         height: 2px;
         background-color: var(--dark);
         border-radius: 2px;
     }
 
-    .header_list{
-        display: none;
-        order: 3;
-        width: 100%;
-        flex: 0 0 100%;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 15px;
-        padding: 15px 0;
-        margin: 0;
+    .menu_toggle:focus-visible + .burger {
+        outline: 2px solid var(--lazr);
+        outline-offset: 3px;
     }
 
-    .menu_toggle:checked ~ .header_list{
+    .header_list {
+        display: none;
+        order: 3;
+        flex: 0 0 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+        width: 100%;
+        margin: 0;
+        padding: 15px 0;
+    }
+
+    .menu_toggle:checked ~ .header_list {
         display: flex;
     }
 
-    .header_menu-item{
+    .header_menu-item,
+    .header_link {
+        display: block;
         width: 100%;
     }
 
-    .header_link{
-        display: block;
-        width: 100%;
-        padding: 12px;
+    .header_link {
+        padding: 10px 12px;
     }
 
     .header_menu_buttonDT {
@@ -91,47 +99,46 @@
         width: 100%;
     }
 
-    .menu_toggle:checked ~ .header_menu_buttonDT{
+    .menu_toggle:checked ~ .header_menu_buttonDT {
         display: flex;
     }
 
-    .hero_content{
+    .hero_content {
         flex-direction: column;
         align-items: center;
         gap: 25px;
         text-align: center;
     }
 
-    .hero_img{
+    .hero_img {
         width: 100%;
         max-width: 500px;
     }
-    
-    .advengas_item{
+
+    .advengas_item {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .landmark-card{
+    .landmark-card {
         flex-direction: column;
     }
 
-    .landmark-card img{
-        display: block;
+    .landmark-card > img {
+        flex: 0 0 220px;
         width: 100%;
+        max-width: 100%;
         height: 220px;
         min-height: 0;
-        object-fit: cover;
     }
 
-
-    .Comment_content{
+    .Comment_content {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 15px;
     }
 
-    .Comments_object{
+    .Comments_object {
         width: auto;
         height: auto;
         min-height: 160px;
@@ -145,61 +152,53 @@
         gap: 20px;
     }
 
-    .footer_elements{
+    .footer_elements {
         flex-direction: column;
         align-items: center;
         text-align: center;
-
     }
 
-    .Login_form {
-        width: calc(100vw - 32px );
-        max-width: 100%;
-    }
-
-    .Login_form_landmark{
+    .Login_form,
+    .Login_form_landmark {
         width: calc(100vw - 32px);
         max-width: 100%;
     }
-}
-
-@media (max-width: 600px){
-    
-
-    
 
     .serch_form_container {
         width: 100%;
     }
 
-    .serch_form_container form{
+    .serch_form_container form {
         display: flex;
         flex-direction: column;
         align-items: stretch;
-        width: 100%;
         gap: 15px;
+        width: 100%;
     }
 
-    .serch_input{
-        
+    .serch_input {
         width: 100%;
-        
+        min-width: 0;
+        margin: 0;
     }
 
-    .serch_button{
+    .serch_input input,
+    .serch_button,
+    .serch_button button {
         width: 100%;
+    }
+
+    .serch_button {
         flex: none;
     }
+}
 
-    .serch_button button{
-        width: 100%;
-    }
 
-    .advengas_item{
-        grid-template-columns: 1fr;
-    }
+@media (max-width: 600px) {
+    
 
-    .Comment_content{
+    .advengas_item,
+    .Comment_content {
         grid-template-columns: 1fr;
     }
 
@@ -216,53 +215,38 @@
         overflow-wrap: anywhere;
     }
 
-    
-
-    
-
-    
-
-    .slider{
+    .slider {
         width: calc(100vw - 32px);
         height: 280px;
     }
 
-    .slider h2{
+    .slider h2 {
         font-size: 24px;
     }
-
-
 }
 
-@media (min-width: 400px){
-    
-    .header_menu_logo{
+
+@media (max-width: 400px) {
+    .header_menu_logo {
         width: 125px;
     }
 
-    .advengas_contener{
+    .advengas_contener {
         min-height: 150px;
         height: auto;
         padding: 20px;
     }
 
-    .landmark-card img{
-        width: 100%;
+    .landmark-card > img {
+        flex-basis: 180px;
         height: 180px;
-        flex-basis: 180px ;
     }
 
-    .landmark-card_content{
+    .landmark-card_content {
         padding: 18px;
     }
 
-    
-
-    
-
-    .slide{
+    .slide {
         padding: 15px;
     }
-
-    
 }

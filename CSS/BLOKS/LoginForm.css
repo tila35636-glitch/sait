@@ -3,8 +3,8 @@
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    
-    background: url(../IMAGES/Donbass_Arena.png) no-repeat;
+
+    background: url(../../IMAGES/Donbass_Arena.png) no-repeat;
     background-size: cover;
     background-position: center;
 }
@@ -66,7 +66,7 @@
 }
 
 .login_checkBox label input {
-    
+
     width: 16px;
     height: 16px;
     margin:0 ;
@@ -94,17 +94,17 @@
 
 .Login_form_navigate{
     position: fixed;
-    
+
     left: 20px;
     top: 20px;
-    
-    
+
+
     width: 150px;
     height: 40px;
     background: transparent;
     border-radius: 12px;
-    
-    
+
+
     border: 2px solid rgb(255, 255, 255, .2);
     backdrop-filter: blur(20px);
     display: flex;
@@ -132,7 +132,7 @@
     font-size: 14px;
 
    color: #fff;
-   
+
 }
 
 .login_links_row{
