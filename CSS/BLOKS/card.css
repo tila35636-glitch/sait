@@ -36,7 +36,7 @@
 }
 
 .landmark-card img{
-    width: 35%;
+    width: 90%;
     min-height: 250px;
     object-fit: cover;
 }
